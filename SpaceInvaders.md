@@ -4,6 +4,6 @@
         height: sys.getWH().h,
         OOP:pjs.OOP,
         key:pjs.keyControl
-     [Pink](https://github.com/ZhdanovPasha/SpaceInvaders/wiki/Pink-Class),
+ [Pink](https://github.com/ZhdanovPasha/SpaceInvaders/wiki/Pink-Class),
         Blue
-          };`
+          };
