@@ -1,5 +1,5 @@
-`SpaceInvaders = {
-        game: pjs.game,
+`SpaceInvaders = {  
+        game: pjs.game,  
         width: sys.getWH().w,
         height: sys.getWH().h,
         OOP:pjs.OOP,
